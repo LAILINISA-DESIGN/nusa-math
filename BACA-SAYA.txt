@@ -1,0 +1,11 @@
+NUSA MATH - paket PWA (Progressive Web App)
+
+Isi folder: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png.
+Semua file harus berada dalam SATU folder yang sama (tidak boleh di dalam subfolder).
+
+1) Unggah seluruh isi folder ini ke hosting HTTPS (Netlify Drop / GitHub Pages / Cloudflare Pages).
+2) Buka link-nya di Chrome HP > menu titik tiga > "Instal aplikasi" / "Tambahkan ke layar utama".
+3) Untuk jadi APK: buka pwabuilder.com, tempel link situs Anda, pilih Package for stores > Android.
+
+Catatan: PWA hanya jalan lewat HTTPS (atau localhost), bukan dengan membuka file langsung (file://).
+Jika isi game diubah, ganti index.html lalu ubah angka versi di sw.js (nusamath-v1 -> nusamath-v2).
