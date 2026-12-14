@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.lailinisa_design.twa",
-        "sha256_cert_fingerprints": ["98:75:6C:16:A3:B1:ED:06:4E:CD:60:95:26:48:7B:0B:65:07:A9:A5:BD:43:87:A1:25:F9:86:FE:DB:6B:8D:1E"]
-      }
-    }]
